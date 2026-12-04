@@ -7,6 +7,7 @@
 🌐 [**AInCh · 四爷 AI 栈**](https://ainch01-arnp.vercel.app/) · 🎵 [**VITROBOX 在线体验**](https://vitrobox.vercel.app/) · 🐦 [**X @reyno2**](https://x.com/reyno2)
 
 *用技术把日常痛点变成顺手又有质感的小作品 · Turning everyday friction into thoughtful, tactile software*
+<img width="2048" height="2048" alt="Gemini_Generated_Image_67jq1a67jq1a67jq" src="https://github.com/user-attachments/assets/87225e8e-abd5-4eef-8757-c9c11315ae47" />
 
 </div>
 
