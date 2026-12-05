@@ -1,7 +1,5 @@
 <div align="center">
 
-# 雷诺 reyno（AInCh · 四爷 AI 栈）
-
 **🚀 Full-Stack & AI Builder | 🧩 Web · Rust · ESP32 | ✨ Crafting Tactile Digital Tools**
 
 🌐 [**AInCh · 四爷 AI 栈**](https://ainch01-arnp.vercel.app/) · 🎵 [**VITROBOX 在线体验**](https://vitrobox.vercel.app/) · 🐦 [**X @reyno2**](https://x.com/reyno2)
