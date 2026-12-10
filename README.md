@@ -98,7 +98,7 @@
 | **esp32-labs** | ESP32-S3 中文工作台指南与实验代码 | [源码](https://github.com/reyno2012-sudo/esp32-labs) |
 | **money8888** | 粪土管理系统 | [源码](https://github.com/reyno2012-sudo/money8888) |
 | **linlibang · 邻里帮** | 面向社区日常互助与生活便民场景的轻量 Web 应用 | [源码](https://github.com/reyno2012-sudo/linlibang) |
-| **Reyno** | 个人创意前端实验场与交互原型集合 | [源码](https://github.com/reyno2012-sudo/Reyno) |
+| **WealthOS** | WealthOS 目标理财管家 (WealthHub) | [源码](https://github.com/reyno2012-sudo/WealthHub)) |
 
 </details>
 
