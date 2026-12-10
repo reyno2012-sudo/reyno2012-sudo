@@ -78,8 +78,8 @@
       <code>JavaScript</code> <code>Community</code> <code>Web App</code>
     </td>
     <td width="50%" valign="top">
-      <strong>🧪 <a href="https://github.com/reyno2012-sudo/Reyno">Reyno</a></strong> · <code>创意实验</code><br/>
-      以个人命名的前端实验场与交互原型集合，记录日常灵感验证与轻量小工具探索。<br/><br/>
+      <strong>🧪 <a href="https://github.com/reyno2012-sudo/WealthHub">WealthOS</a></strong> · <code>WealthHub</code><br/>
+      WealthOS目标理财管家 — 跨平台资产汇总与可视化报表看板。<br/><br/>
       <code>JavaScript</code> <code>Experiments</code> <code>Creative Web</code>
     </td>
   </tr>
