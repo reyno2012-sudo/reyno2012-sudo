@@ -61,8 +61,8 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>💰 <a href="https://github.com/reyno2012-sudo/money8888">money8888 · 粪土管理系统</a></strong> · <code>生活工具</code><br/>
-      用带点冷幽默的方式打理个人财务与日常账目，轻量直观。<br/><br/>
+      <strong>💰 <a href="https://github.com/reyno2012-sudo/money8888">money8888 · 粪土管理系统</a></strong> · <code>农业工具</code><br/>
+      AI+IoT驱动的粪土资源化循环管理平台。<br/><br/>
       <code>TypeScript</code> <code>Personal Tool</code>
     </td>
     <td width="50%" valign="top">
